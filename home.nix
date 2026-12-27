@@ -6,6 +6,7 @@
   programs.home-manager.enable = true;
   imports = [
     ./packages.nix
+    ./claude.nix
     ./fish.nix
     ./ghostty.nix
     ./git.nix
